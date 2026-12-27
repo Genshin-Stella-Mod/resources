@@ -7,8 +7,8 @@ Please also note that we do not use GIMI.
 The benefits of subscribing are purely a gesture of appreciation for your support. They are not digital products that can be purchased.
 
 📄 License
-For more information about the license, visit: https://sefinek.net/genshin-stella-mod/docs?page=license_3dmigoto
+For more information about the license, visit: https://stella.sefinek.net/docs?page=license_3dmigoto
 
 🌍 Links
-* Stella Mod Plus: https://sefinek.net/genshin-stella-mod/subscription
+* Stella Mod Plus: https://stella.sefinek.net/subscription
 * Discord server: https://discord.gg/k2wfGRq4dT
