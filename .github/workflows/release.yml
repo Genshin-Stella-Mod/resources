@@ -16,10 +16,8 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Archive folder
-        uses: vimtor/action-zip@v1
-        with:
-          files: public/resources
-          dest: resources.zip
+        working-directory: public/resources
+        run: 7z a -tzip -mx=9 "$GITHUB_WORKSPACE/resources.zip" .
 
       - name: Create a new release
         uses: ncipollo/release-action@v1

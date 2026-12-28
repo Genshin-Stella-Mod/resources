@@ -6,8 +6,7 @@ Repository containing a collection of presets and shaders used by the [Genshin S
 1. **ReShade**
     - **Addons:** [public/resources/ReShade/Addons](public/resources/ReShade/Addons)
     - **Presets:** [public/resources/ReShade/Presets](public/resources/ReShade/Presets)
-        - **Made by community:** [public/resources/ReShade/Presets/1.%20Made%20by%20community](public/resources/ReShade/Presets/1.%20Made%20by%20community)
-        - **Other:** [public/resources/ReShade/Presets/2.%20Other](public/resources/ReShade/Presets/2.%20Other)
+        - **Your presets (free space for users):** [public/resources/ReShade/Presets/1.%20Your%20presets](public/resources/ReShade/Presets/1.%20Your%20presets)
     - **Shaders:** [public/resources/ReShade/Shaders](public/resources/ReShade/Shaders)
         - **Effects:** [public/resources/ReShade/Shaders/Effects](public/resources/ReShade/Shaders/Effects)
         - **Textures:** [public/resources/ReShade/Shaders/Textures](public/resources/ReShade/Shaders/Textures)
@@ -27,14 +26,10 @@ Users have the option to change this folder. It is recommended that the resource
 The path should also be convenient for the user.
 
 ## 👥 Collaboration
-If you'd like to add your preset to the Stella Mod Resources, please create a new [Pull request](https://github.com/Genshin-Stella-Mod/resources/pulls).
+Found a bug or want to improve something? Please create a new [Pull request](https://github.com/Genshin-Stella-Mod/resources/pulls).
 Your contribution will be greatly appreciated (:
 
-> [!WARNING]  
-> MAKE SURE YOU HAVE PLACED THE PRESET IN THE CORRECT PATH!
-> ADDITIONALLY, FILES MUST FOLLOW THE PROPER NAMING CONVENTIONS!
-> BE SURE TO READ THE RULES AVAILABLE [HERE](https://github.com/Genshin-Stella-Mod/resources/tree/main/public/resources/ReShade/Presets/1.%20Made%20by%20community).
-> FAILURE TO FOLLOW THE RULES MAY RESULT IN YOUR PULL REQUEST BEING REJECTED!
+We no longer accept community presets in this repository. You can keep your own presets on your computer in the `ReShade\Presets\1. Your presets` folder. Updates will not delete them.
 
 
 ## 💙 Attribution
