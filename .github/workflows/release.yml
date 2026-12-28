@@ -15,14 +15,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Archive folder
-        working-directory: public/resources
-        run: 7z a -tzip -mx=9 "$GITHUB_WORKSPACE/resources.zip" .
-
-      - name: Create a new release
-        uses: ncipollo/release-action@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Pack resources
+        uses: sefinek/7zip-action@v1
         with:
-          artifacts: resources.zip
-          generateReleaseNotes: true
+          source: public/resources
+          destination: resources.zip
+
+      - name: Create a release
+        uses: sefinek/7zip-action/release@v1
+        with:
+          files: resources.zip
+          token: ${{ secrets.RELEASE_TOKEN || github.token }}
