@@ -15,14 +15,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - name: Pack resources
+      - name: Pack and release
         uses: sefinek/7zip-action@v1
         with:
           source: public/resources
           destination: resources.zip
-
-      - name: Create a release
-        uses: sefinek/7zip-action/release@v1
-        with:
-          files: resources.zip
+          release: true
           token: ${{ secrets.RELEASE_TOKEN || github.token }}
